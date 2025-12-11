@@ -1,0 +1,2 @@
+impacket>=0.10.2
+psutil>=5.9
